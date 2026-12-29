@@ -1,0 +1,6 @@
+# Copy to android/key.properties and replace all values.
+# Keep key.properties and the .jks file private; never commit them.
+storeFile=../nialike-upload-key.jks
+storePassword=REPLACE_WITH_YOUR_STORE_PASSWORD
+keyAlias=nialike-upload
+keyPassword=REPLACE_WITH_YOUR_KEY_PASSWORD

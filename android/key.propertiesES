@@ -1,0 +1,4 @@
+storePassword=Choro@8697
+keyPassword=Choro@8697
+keyAlias=upload
+storeFile=/Users/a/upload-keystore.jks

@@ -1,0 +1,40 @@
+name: nialike
+description: "NiaLike Event & Invitation Management Mobile App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.7.0
+  flutter_secure_storage: ^10.3.4
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  permission_handler: ^12.0.1
+  url_launcher: ^6.3.1
+  mobile_scanner: ^7.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/icon.png
+  remove_alpha_ios: true
